@@ -1,0 +1,5 @@
+index,name,cost_k_uah,quality_score,lead_time_days
+0,local_module,20,75,14
+1,contractor,28,90,21
+2,hybrid,24,84,18
+3,extended,27,88,25
